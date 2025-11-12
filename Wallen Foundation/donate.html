@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Donate - Morgan Wallen Foundation</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .header-image {
+            width: 100%;
+            height: 300px;
+            background-image: url('assets/image/home-header.jpg');
+            background-size: cover;
+            background-position: center;
+            margin-bottom: 2rem;
+            position: relative;
+        }
+        .header-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(0, 0, 0, 0.4);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+            color: white;
+            text-align: center;
+            padding: 1rem;
+        }
+        .header-title {
+            font-size: 2.5rem;
+            font-weight: bold;
+            margin-bottom: 1rem;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+        }
+        .header-subtitle {
+            font-size: 1.25rem;
+            max-width: 600px;
+            text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
+        }
+    </style>
+</head>
+<body class="bg-gray-50 min-h-screen">
+    <div class="header-image">
+        <div class="header-overlay">
+            <h1 class="header-title">Support Our Mission</h1>
+            <p class="header-subtitle">Help us transform lives through sports, music, and community service</p>
+        </div>
+    </div>
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-12">
+            <h1 class="text-4xl font-bold text-gray-900 mb-4">Support Youth in Sports & Music</h1>
+            <p class="text-lg text-gray-600">Your donation helps transform dreams into reality through sports, music, and community support</p>
+        </div>
+
+        <div class="flex justify-start">
+            <a href="index.html" class="mb-4 px-6 py-2 bg-gray-200 text-gray-700 rounded-full font-semibold shadow hover:bg-gray-300 transition-all">← Back to Home</a>
+        </div>
+        <div class="bg-white rounded-2xl shadow-xl p-8 mb-8">
+            <div class="mb-8">
+                <label for="donationAmount" class="block text-sm font-medium text-gray-700 mb-2">Donation Amount (USD)</label>
+                <div class="mt-1 relative rounded-md shadow-sm">
+                    <div class="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none">
+                        <span class="text-gray-500 sm:text-sm">$</span>
+                    </div>
+                    <input type="number" 
+                           id="donationAmount" 
+                           class="focus:ring-emerald-500 focus:border-emerald-500 block w-full pl-10 pr-12 sm:text-sm border-gray-300 rounded-lg py-3" 
+                           placeholder="Enter amount" 
+                           min="100">
+                </div>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-6">
+                <!-- Card Payment Option -->
+                <div class="bg-gray-50 rounded-xl p-6 hover:shadow-md transition-shadow cursor-pointer border-2 border-transparent hover:border-emerald-500">
+                    <div class="flex items-center justify-center w-12 h-12 bg-emerald-100 rounded-lg mb-4">
+                        <svg class="w-6 h-6 text-emerald-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 10h18M7 15h1m4 0h1m-7 4h12a3 3 0 003-3V8a3 3 0 00-3-3H6a3 3 0 00-3 3v8a3 3 0 003 3z"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-lg font-semibold mb-2">Card Payment</h3>
+                    <p class="text-gray-600 mb-4">Secure payment via credit or debit card</p>
+                    <button id="donateStripe" 
+                            class="w-full bg-gray-600 text-white py-3 px-6 rounded-full text-lg font-bold shadow-lg hover:bg-emerald-700 focus:outline-none focus:ring-4 focus:ring-emerald-300 transition-all">
+                        💳 Donate with Card
+                    </button>
+                </div>
+
+                <!-- Crypto Payment Option -->
+                <div class="bg-gray-50 rounded-xl p-6 hover:shadow-md transition-shadow cursor-pointer border-2 border-transparent hover:border-emerald-500">
+                    <div class="flex items-center justify-center w-12 h-12 bg-emerald-100 rounded-lg mb-4">
+                        <svg class="w-6 h-6 text-emerald-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-lg font-semibold mb-2">Cryptocurrency</h3>
+                    <p class="text-gray-600 mb-4">Donate using your preferred crypto</p>
+                    <button id="donateCrypto" 
+                            class="w-full bg-yellow-500 text-white py-3 px-6 rounded-full text-lg font-bold shadow-lg hover:bg-yellow-600 focus:outline-none focus:ring-4 focus:ring-yellow-300 transition-all">
+                         Donate with Crypto
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Additional Information -->
+        <div class="text-center text-gray-600">
+            <p class="mb-4">Your donation will help support</p>
+            <div class="grid md:grid-cols-3 gap-6 text-left">
+                <div class="bg-white p-4rounded-lg shadow-sm">
+                    <h4 class="font-semibold mb-2">⚾ Youth Sports</h4>
+                    <p class="text-sm">Provide opportunities for kids to learn discipline and teamwork through sports</p>
+                </div>
+                <div class="bg-white p-4 rounded-lg shadow-sm">
+                    <h4 class="font-semibold mb-2">🎶 Music Programs</h4>
+                    <p class="text-sm">Support young artists and music education initiatives</p>
+                </div>
+                <div class="bg-white p-4 rounded-lg shadow-sm">
+                    <h4 class="font-semibold mb-2">🤝 Community Aid</h4>
+                    <p class="text-sm">Help communities in times of crisis with essential supplies and support</p>
+                </div>
+            </div>
+        </div>
+
+</section>
+
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+    document.getElementById('donateCrypto').addEventListener('click', () => {
+        const amount = document.getElementById('donationAmount').value;
+        if (!amount) return alert('Enter an amount first!');
+        window.location.href = `crypto.html?amount=${amount}`;
+    });
+
+    document.getElementById('donateStripe').addEventListener('click', () => {
+        const amount = document.getElementById('donationAmount').value;
+        if (!amount) {
+            alert('Please enter a donation amount first');
+            return;
+        }
+        if (amount < 5) {
+            alert('Minimum donation amount is $5');
+            return;
+        }
+        window.location.href = `https://nowpayments.io/donation?amount=${amount}`;
+    });
+});
+</script> 

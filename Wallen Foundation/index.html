@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Morgan Wallen Foundation</title>
+    <style>
+        /* Reset and base styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            background: #f5f5f5;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 1rem;
+        }
+
+        nav {
+            flex-wrap: wrap;
+        }
+
+        .nav-links {
+            flex-wrap: wrap;
+        }
+
+        .logo span {
+            font-size: 1.2rem;
+        }
+
+        @media (max-width: 900px) {
+            .mission {
+                flex-direction: column;
+                gap: 2rem;
+            }
+            .impact-gallery {
+                flex-wrap: wrap;
+                gap: 1rem;
+            }
+        }
+
+        @media (max-width: 600px) {
+            nav {
+                flex-direction: column;
+                align-items: stretch;
+                padding: 0.5rem 0.5rem 0.25rem 0.5rem;
+            }
+            .logo {
+                justify-content: center;
+                margin-bottom: 0.5rem;
+            }
+            .logo img {
+                width: 32px;
+                height: 32px;
+            }
+            .logo span {
+                font-size: 0.95rem;
+            }
+            .nav-links {
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 0.5rem;
+                font-size: 0.95rem;
+                margin-bottom: 0.5rem;
+            }
+            .nav-links a {
+                padding: 0.5rem 0.75rem;
+            }
+            .hero {
+                height: 300px;
+                padding: 1rem;
+            }
+            .hero-content {
+                padding: 1rem;
+                max-width: 100%;
+            }
+            .mission {
+                padding: 2rem 1rem;
+            }
+            .impact {
+                padding: 2rem 1rem;
+            }
+            .about {
+                padding: 2rem 1rem;
+            }
+            .impact-gallery {
+                flex-direction: column;
+                align-items: center;
+            }
+            .impact-image {
+                max-width: 100%;
+                height: auto;
+            }
+        }
+
+        /* Navigation */
+        nav {
+            background-color: #003366;
+            padding: 1rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            color: white;
+            text-decoration: none;
+            font-size: 1.5rem;
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .logo img {
+            width: 50px;
+            height: 50px;
+            object-fit: contain;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+        }
+
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+            padding: 0.5rem 1rem;
+        }
+
+        .nav-links a.donate {
+            background-color: #00b4d8;
+            border-radius: 25px;
+            padding: 8px 24px;
+        }
+
+        /* Hero Section */
+        .hero {
+            position: relative;
+            height: 600px;
+            background-image: url('assets/image/baseball-fence-background.jpg');
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+        }
+
+        .hero-content {
+            max-width: 800px;
+            padding: 2rem;
+        }
+
+        .donate-button {
+            display: inline-block;
+            padding: 12px 32px;
+            background-color: #00b4d8;
+            color: white;
+            text-decoration: none;
+            border-radius: 25px;
+            margin-top: 1rem;
+            font-size: 1.1rem;
+            transition: background-color 0.3s ease;
+        }
+
+        .donate-button:hover {
+            background-color: #0096b4;
+        }
+
+        /* Mission Section */
+        .mission {
+            padding: 4rem 2rem;
+            display: flex;
+            gap: 4rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .mission-image {
+            flex: 1;
+        }
+
+        .mission-content {
+            flex: 1;
+        }
+
+        .mission-image img {
+            max-width: 100%;
+            border-radius: 8px;
+        }
+
+        /* Impact Section */
+        .impact {
+            background-color: #f5f5f5;
+            padding: 4rem 2rem;
+            text-align: center;
+        }
+
+        .impact-gallery {
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .impact-image {
+            max-width: 400px;
+            border-radius: 8px;
+        }
+
+        /* About Section */
+        .about {
+            padding: 4rem 2rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #003366;
+            color: white;
+            text-align: center;
+            padding: 1rem;
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <a href="#" class="logo">
+            <img src="assets/image/logo.png" alt="MWF Logo">
+            <span>Morgan Wallen Foundation</span>
+        </a>
+        <div class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#impact">Impact</a>
+            <a href="#about">About us</a>
+            <a href="donate.html" class="donate">Donate</a>
+        </div>
+    </nav>
+
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1>Join us in transforming dreams into reality.</h1>
+            <p>Your support can make a significant impact on the causes that matter most.</p>
+            <a href="donate.html" class="donate-button">Donate</a>
+        </div>
+    </section>
+
+    <section class="mission">
+        <div class="mission-image">
+            <img src="assets/image/photo-quote.jpg" alt="Morgan Wallen playing baseball">
+        </div>
+        <div class="mission-content">
+            <h2>Mission</h2>
+            <p>"The Morgan Wallen Foundation combines my love of sports, music and community service. Without sports and music, I don't know where I'd be. I know my life would look a whole lot different, so I want to give great opportunities to kids in these areas. In addition, MWF lends a helping hand when we see communities in need."</p>
+            <p>- Morgan Wallen</p>
+            <a href="donate.html" class="donate-button">Donate</a>
+        </div>
+    </section>
+
+    <section class="impact" id="impact">
+        <h2>Impact</h2>
+        <p>The Morgan Wallen Foundation supports programs for youth in the areas of sports and music. We are also committed to helping communities in times of crisis, ensuring access to food, critical supplies, and more.</p>
+        <div class="impact-gallery">
+            <img src="assets/image/path-to-impact-2.jpg" alt="Community impact image 2" class="impact-image">
+            <img src="assets/image/path-to-impact-1.jpg" alt="Community impact image 3" class="impact-image">
+            <img src="assets/image/path-to-impact-3.jpg" alt="Community impact image 3" class="impact-image">
+        </div>
+        </div>
+    </section>
+
+    <section class="about" id="about">
+        <h2>About Us</h2>
+        <p>Access to sports and music transformed and enriched Morgan Wallen's life in ways he never could have imagined growing up as a kid in East Tennessee. They have been a constant presence since the age of three. Playing sports instilled in him the values and benefits of discipline, hard work and commitment. Exposure to music at a young age has led him to become the country artist he is today.</p>
+        <p>With a core belief that all children deserve a chance to thrive, play and create through sports and music, the Morgan Wallen Foundation (MWF) supports programs for youth in these two areas. MWF is also dedicated to being there for communities in times of need. Whether it's providing supplies in the wake of natural disasters, meals for first responders, distributing groceries to food insecure families, we are here to help.</p>
+        <p>The foundation is primarily funded by Morgan Wallen and consumer donations. Three dollars from every concert ticket Morgan sells goes to support the foundation's work.</p>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Morgan Wallen Foundation. All Rights Reserved.</p>
+    </footer>
+</body>
+</html>
